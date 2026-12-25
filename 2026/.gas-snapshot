@@ -1,0 +1,4 @@
+Boundaries:testMetadataCycleAndRoyalty() (gas: 173356)
+Suite:invariantAccounting() (runs: 64, calls: 2048, reverts: 1652)
+Suite:testFuzzCycle(uint8) (runs: 1000, μ: 107976, ~: 110552)
+Suite:testWorkflow() (gas: 146906)
